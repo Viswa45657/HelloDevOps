@@ -1,0 +1,14 @@
+C:\DevOpsTraining\HelloDevOps\HelloDevOps\bin\Debug\net10.0\HelloDevOps.exe
+C:\DevOpsTraining\HelloDevOps\HelloDevOps\bin\Debug\net10.0\HelloDevOps.deps.json
+C:\DevOpsTraining\HelloDevOps\HelloDevOps\bin\Debug\net10.0\HelloDevOps.runtimeconfig.json
+C:\DevOpsTraining\HelloDevOps\HelloDevOps\bin\Debug\net10.0\HelloDevOps.dll
+C:\DevOpsTraining\HelloDevOps\HelloDevOps\bin\Debug\net10.0\HelloDevOps.pdb
+C:\DevOpsTraining\HelloDevOps\HelloDevOps\obj\Debug\net10.0\HelloDevOps.GeneratedMSBuildEditorConfig.editorconfig
+C:\DevOpsTraining\HelloDevOps\HelloDevOps\obj\Debug\net10.0\HelloDevOps.AssemblyInfoInputs.cache
+C:\DevOpsTraining\HelloDevOps\HelloDevOps\obj\Debug\net10.0\HelloDevOps.AssemblyInfo.cs
+C:\DevOpsTraining\HelloDevOps\HelloDevOps\obj\Debug\net10.0\HelloDevOps.csproj.CoreCompileInputs.cache
+C:\DevOpsTraining\HelloDevOps\HelloDevOps\obj\Debug\net10.0\HelloDevOps.dll
+C:\DevOpsTraining\HelloDevOps\HelloDevOps\obj\Debug\net10.0\refint\HelloDevOps.dll
+C:\DevOpsTraining\HelloDevOps\HelloDevOps\obj\Debug\net10.0\HelloDevOps.pdb
+C:\DevOpsTraining\HelloDevOps\HelloDevOps\obj\Debug\net10.0\HelloDevOps.genruntimeconfig.cache
+C:\DevOpsTraining\HelloDevOps\HelloDevOps\obj\Debug\net10.0\ref\HelloDevOps.dll
