@@ -27,7 +27,7 @@ jobs:
         run: dotnet restore HelloDevOps.Tests
 
       - name: Build application
-        run: dotnet build HelloDevOps/HelloDevOps.csproj --configuration Release --no-restore
+        run: dotnet build DevOpsTraining/HelloDevOps/HelloDevOps.csproj --configuration Release --no-restore
 
       - name: Run automated tests
         run: dotnet test HelloDevOps.Tests --configuration Release
