@@ -1,0 +1,33 @@
+
+name: HelloDevOps-CI
+
+on:
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build-and-test:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout source code
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Restore dependencies
+        run: dotnet restore HelloDevOps.Tests
+
+      - name: Build application
+        run: dotnet build HelloDevOps/HelloDevOps.csproj --configuration Release --no-restore
+
+      - name: Run automated tests
+        run: dotnet test HelloDevOps.Tests --configuration Release
