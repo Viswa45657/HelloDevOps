@@ -1,0 +1,21 @@
+
+name: My First GitHub Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Display Welcome Message
+        run: echo "Hello! My first GitHub Actions workflow is running."
+
+      - name: Display Current Date
+        run: date
+
+      - name: Display Message
+        run: echo "Welcome to DevOps Learning"
